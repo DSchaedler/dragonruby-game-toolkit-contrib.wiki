@@ -12,7 +12,7 @@ Official Documentation is listed above each code sample.
 `.elapsed? #` - Returns true when args.state.tick count is equal to or greater than a provided value.
 
 [Entities and Collision](https://dragonruby-docs.readthedocs.io/en/latest/10-entities-and-collisions/)\
-`intersects_rect(rect)?` - Returns true if the object intersects a rectangle.
+`.intersects_rect(rect)?` - Returns true if the object intersects a rectangle.
 
 [Labels](https://dragonruby-docs.readthedocs.io/en/latest/97-cheatsheet/#labels-argsoutputslabels)\
-`calcstringbox("string", font size, font file)` - Determine the size of text on screen. Returns an array `[x_size, y_size, width, height]`
+`.calcstringbox("string", font size, font file)` - Determine the size of text on screen. Returns an array `[x_size, y_size, width, height]`
