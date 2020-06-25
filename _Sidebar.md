@@ -1,4 +1,4 @@
-### Wiki Tree:
+### Pages:
 [Home](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki)\
 [Inputs](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/Inputs)\
 [Outputs](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/Outputs)
