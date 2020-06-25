@@ -1,0 +1,6 @@
+Useful Links:\
+[Readme](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/README.txt)\
+[Cheatsheet](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/CHEATSHEET.txt)\
+[Hello World](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/app/main.rb)\
+[Sample Sprites](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/tree/master/deploy_template/mygame/sprites)\
+[Unorganized Documentation](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/documentation/99-todo.md)
