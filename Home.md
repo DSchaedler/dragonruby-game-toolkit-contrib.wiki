@@ -1,11 +1,15 @@
 # DragonRuby Game Toolkit Contrib Wiki
 
+**Amir Rajan has stated that official documentation is being worked on.**
+
 This wiki is a centralized location to document API calls and other publicly available information on the DragonRuby Game Toolkit (GTK). 
 
 Do not submit copyrighted information, files, or documents to this wiki. This includes, but is not limited to:
 - DragonRuby Engine binaries, files, documentation or samples.
 - Code Samples from other sources, without the express written permission of their author.
 - Complete Reproductions of publicly available tutorials, samples or other material (Linking to them is encouraged).
+
+Sources are required for any information posted on the wiki. If a publicly accessible source is not available, do not include it here. Permission has not been obtained to document the GTK.
 
 # Getting Started
 Requirements
