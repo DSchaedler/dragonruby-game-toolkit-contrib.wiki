@@ -15,6 +15,10 @@ Many arguments of these API calls are optional. Official documentation is linked
 `args.inputs.mouse.click` - Returns true every frame the mouse is clicked. "click" is aliased with "down".\
 `args.inputs.mouse.up` - Returns true every frame the mouse is not clicked.
 
+`args.inputs.mouse.click.points.x` - Returns the x value of the last mouse click. - [Source](https://dragonruby-docs.readthedocs.io/en/latest/tutorials/hello-world/#part-3)\
+`args.inputs.mouse.click.points.y` - Returns the y value of the last mouse click. - [Source](https://dragonruby-docs.readthedocs.io/en/latest/tutorials/hello-world/#part-3)
+
+
 `args.inputs.mouse.button_left` - Returns true every frame the Left mouse button is clicked.\
 `args.inputs.mouse.button_middle` - Returns true every frame the Middle mouse button is clicked.\
 `args.inputs.mouse.button_right` - Returns true every frame the Middle mouse button is clicked.
