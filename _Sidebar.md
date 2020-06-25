@@ -3,6 +3,11 @@
 [API Calls](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/API-Calls)\
 [Inputs](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/Inputs)\
 [Outputs](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/Outputs)
+
+### Documentation Sources:
+[DragonRuby GTK GitHub](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib)\
+[DragonRuby Read the Docs](https://dragonruby-docs.readthedocs.io/en/latest/)
+
 ### Useful Links:
 [High Level Overview](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/documentation/01-high-level.md)\
 [Readme](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/README.txt)\
