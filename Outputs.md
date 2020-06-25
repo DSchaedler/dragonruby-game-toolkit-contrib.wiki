@@ -1,4 +1,4 @@
-# API Calls - Outputs
+# Outputs
 
 [Labels](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/Labels)
 
