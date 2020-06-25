@@ -1,5 +1,5 @@
 Useful Links:\
-[High Level Overview](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/documentation/01-high-level.md)
+[High Level Overview](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/documentation/01-high-level.md)\
 [Readme](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/README.txt)\
 [Cheatsheet](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/CHEATSHEET.txt)\
 [Hello World](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/app/main.rb)\
