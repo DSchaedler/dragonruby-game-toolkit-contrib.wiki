@@ -1,3 +1,5 @@
+### [All Commands](https://dragonruby-docs.readthedocs.io/en/latest/11-commands/)
+
 ### Pages:
 [Home](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki)\
 [API Calls](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/API-Calls)\
