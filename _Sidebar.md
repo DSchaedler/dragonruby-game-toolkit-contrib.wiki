@@ -1,3 +1,8 @@
+Wiki Tree:\
+- [Home](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki)
+- [Inputs](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/Inputs)
+- [Outputs](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/Outputs)
+
 Useful Links:\
 [High Level Overview](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/documentation/01-high-level.md)\
 [Readme](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/README.txt)\
