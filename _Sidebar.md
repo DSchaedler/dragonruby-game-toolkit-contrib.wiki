@@ -1,5 +1,6 @@
 ### Pages:
 [Home](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki)\
+[API Calls](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/API-Calls)\
 [Inputs](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/Inputs)\
 [Outputs](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/Outputs)
 ### Useful Links:
