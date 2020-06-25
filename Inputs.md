@@ -27,7 +27,7 @@ Many arguments of these API calls are optional. Official documentation is linked
 `args.inputs.mouse.wheel.x` - Returns the value of left or right mouse wheel movement.\
 `args.inputs.mouse.wheel.y` - Returns the value of up or down mouse wheel movement.
 
-[Controller](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/documentation/08-controllers.md) - [List of Keys](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/documentation/08-controllers.md#list-of-keys)\
+[Controller](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/documentation/08-controllers.md) - [List of Buttons](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/documentation/08-controllers.md#list-of-keys)\
 `args.inputs.controller_one` - Reference to Controller 1.\
 `args.inputs.controller_two` - Reference to Controller 2
 
