@@ -12,4 +12,5 @@ Requirements
 - A copy of the DragonRuby GTK. It is available from [itch.io](https://dragonruby.itch.io/dragonruby-gtk).
 - Knowledge of the Ruby programming language. Tutorials are available online including a course on [codeacademy](https://www.codecademy.com/catalog/language/ruby).
 
-# [High Level Overview](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/documentation/01-high-level.md)
+### [View the README](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/README.txt)
+### [High Level Overview](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/documentation/01-high-level.md)
