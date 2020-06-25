@@ -1,4 +1,4 @@
-### [All Commands](https://dragonruby-docs.readthedocs.io/en/latest/11-commands/)
+### [All Commands](https://dragonruby-docs.readthedocs.io/en/latest/11-commands/) (Missing Documentation)
 
 ### Pages:
 [Home](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki)\
