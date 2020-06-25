@@ -12,7 +12,7 @@
 [High Level Overview](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/documentation/01-high-level.md)\
 [Readme](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/README.txt)\
 [GitHub Cheatsheet](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/CHEATSHEET.txt)\
-[readthedocs Cheatsheet](https://dragonruby-docs.readthedocs.io/en/latest/97-cheatsheet/)\
+[Read the Docs Cheatsheet](https://dragonruby-docs.readthedocs.io/en/latest/97-cheatsheet/)\
 [Hello World](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/app/main.rb)\
 [Sample Sprites](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/tree/master/deploy_template/mygame/sprites)\
 [Unorganized Documentation](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib/blob/master/deploy_template/mygame/documentation/99-todo.md)\
