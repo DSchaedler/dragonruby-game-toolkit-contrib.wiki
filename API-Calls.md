@@ -15,7 +15,7 @@ Official Documentation is listed above each code sample.
 `.intersects_rect(rect)?` - Returns true if the object intersects a rectangle.
 
 [Labels](https://dragonruby-docs.readthedocs.io/en/latest/97-cheatsheet/#labels-argsoutputslabels)\
-`args.gtk.args.calcstringbox("string", font size, font file)` - Determine the size of text on screen. Returns an array `[x_size, y_size, width, height]`
+`args.gtk.args.calcstringbox("string", font size, font file)` - Determine the size of text on screen. Returns an array `[width, height]`
 
 ## GTK
 [GTK](https://dragonruby-docs.readthedocs.io/en/latest/97-cheatsheet/#gtk)\
