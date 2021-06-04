@@ -2,13 +2,17 @@
 
 ### [DragonRuby Official Discord](http://discord.dragonruby.org)
 
-### Pages:
-[Home](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki)\
-[API Calls](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/API-Calls)\
+### Ruby:
+
+### API:
+[Engine Options](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/API-Calls)\
 [Inputs](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/Inputs)\
 [Outputs](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/Outputs)
 
+### Knowledge
+
 ### Documentation Sources:
+[Official Docs](https://docs.dragonruby.org)
 [DragonRuby GTK GitHub](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib)\
 [DragonRuby Read the Docs](https://dragonruby-docs.readthedocs.io/en/latest/)
 
