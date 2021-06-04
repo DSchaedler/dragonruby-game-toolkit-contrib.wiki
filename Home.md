@@ -1,6 +1,6 @@
 # DragonRuby Game Toolkit Contrib Wiki
 
-**Amir Rajan has stated that official documentation is being worked on.**
+**The official documentation for DragonRuby is at https://docs.dragonruby.org**
 
 This wiki is a centralized location to document API calls and other publicly available information on the DragonRuby Game Toolkit (GTK). 
 
