@@ -9,7 +9,7 @@
 [Inputs](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/Inputs)\
 [Outputs](https://github.com/DSchaedler/dragonruby-game-toolkit-contrib/wiki/Outputs)
 
-### Knowledge
+### Knowledge:
 
 ### Documentation Sources:
 [Official Docs](https://docs.dragonruby.org)
