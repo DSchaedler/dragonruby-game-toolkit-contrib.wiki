@@ -12,7 +12,7 @@
 ### Knowledge:
 
 ### Documentation Sources:
-[Official Docs](https://docs.dragonruby.org)
+[Official Docs](https://docs.dragonruby.org)\
 [DragonRuby GTK GitHub](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib)\
 [DragonRuby Read the Docs](https://dragonruby-docs.readthedocs.io/en/latest/)
 
