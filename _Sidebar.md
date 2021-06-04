@@ -1,4 +1,4 @@
-### [All Commands](https://dragonruby-docs.readthedocs.io/en/latest/11-commands/) (Missing Documentation)
+### [Official Docs](https://docs.dragonruby.org)
 
 ### [DragonRuby Official Discord](http://discord.dragonruby.org)
 
