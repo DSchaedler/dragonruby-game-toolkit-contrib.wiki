@@ -1,4 +1,4 @@
-DragonRuby has no native support for returning a random integer in a given range.
+DragonRuby has no native support for returning a random integer in a given range. A simple way to implement this uses only basic math.
 
 ```ruby
 def randr(min, max)
