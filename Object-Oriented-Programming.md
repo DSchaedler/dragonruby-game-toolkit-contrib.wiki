@@ -1,3 +1,4 @@
+# Passing `args` and `tick`
 DragonRuby does not natively support object oriented programming. Therefore, the game `tick` and engine `args` will have to be passed to any objects created.
 
 ```ruby
