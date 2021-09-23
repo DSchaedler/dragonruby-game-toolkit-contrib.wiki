@@ -1,5 +1,3 @@
-# DragonRuby GTK Community Wiki
-
 **The official documentation for DragonRuby is at https://docs.dragonruby.org**  
 Join the community discord for more help: [http://discord.dragonruby.org/](http://discord.dragonruby.org/) (It's where most of this information is from)
 
